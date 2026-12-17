@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio of Aditya Singh — Software Engineer, AI & ML Enthusiast, and BCA Final Year student skilled in Python, Java, C++, Web Development, Data Analytics, and Cybersecurity Fundamentals."
+    />
+    <title>Aditya Singh — Software Engineer | AI &amp; ML Enthusiast</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css?v=5" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Preserved Scroll-Driven Canvas Layer + Atmospheric Navy Veil -->
+    <div class="bg-layers" aria-hidden="true">
+      <canvas id="frame-canvas"></canvas>
+      <div class="bg-navy-veil" id="bg-vignette"></div>
+      <canvas id="three-bg-canvas"></canvas>
+      <div class="bg-grid-overlay"></div>
+    </div>
+
+    <!-- Sticky Glassmorphic Navigation -->
+    <header class="site-header" id="site-header">
+      <div class="nav-inner">
+        <a href="#hero" class="brand-mark" aria-label="Aditya Singh Home">
+          <span class="brand-emblem">AS</span>
+          <span class="brand-text">ADITYA SINGH</span>
+        </a>
+
+        <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
+          <a href="#about" class="nav-link">About</a>
+          <a href="#skills" class="nav-link">Skills</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#experience" class="nav-link">Experience</a>
+          <a href="#education" class="nav-link">Education</a>
+          <a href="#contact" class="nav-link nav-cta">Contact</a>
+        </nav>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-expanded="false"
+          aria-controls="nav-links"
+          aria-label="Toggle navigation menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main-content" class="container">
+      <!-- HERO SECTION -->
+      <section class="hero" id="hero" aria-label="Introduction">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>BCA FINAL YEAR &bull; SATNA, MP, INDIA</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Aditya Singh</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Software Engineer <span class="sep">|</span> AI &amp; ML Enthusiast
+            <span class="sep">|</span> BCA Final Year
+          </p>
+
+          <p class="hero-summary">
+            Building practical software solutions with Python, Java, C++, and
+            modern web technologies — driven by data analytics, machine
+            learning, and cybersecurity fundamentals.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Projects</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-glass">Get in Touch</a>
+          </div>
+
+          <div class="hero-socials" aria-label="Social profiles">
+            <a
+              href="https://github.com/adityasinghchandelbuilds"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-chip"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M12 2C6.48 2 2 6.58 2 12.26c0 4.53 2.87 8.37 6.84 9.73.5.09.68-.22.68-.49 0-.24-.01-.88-.01-1.73-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.35 1.12 2.92.85.09-.67.35-1.12.63-1.38-2.22-.26-4.56-1.14-4.56-5.08 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.31.1-2.73 0 0 .84-.27 2.75 1.05A9.38 9.38 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.32 2.75-1.05 2.75-1.05.55 1.42.2 2.47.1 2.73.64.72 1.03 1.64 1.03 2.76 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.26 10.26 0 0 0 22 12.26C22 6.58 17.52 2 12 2Z"
+                />
+              </svg>
+              <span>GitHub</span>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/aditya-singh-16923a401"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-chip"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M6.94 8.5H3.56V19.5H6.94V8.5ZM5.25 3.5A2.02 2.02 0 0 0 3.22 5.52c0 1.11.9 2.02 2.03 2.02s2.03-.91 2.03-2.02A2.02 2.02 0 0 0 5.25 3.5ZM20.44 13.02c0-3.11-1.66-4.56-3.88-4.56-1.79 0-2.59 1-3.04 1.7V8.5H10.16c.04.97 0 11 0 11h3.36v-6.14c0-.33.02-.66.12-.89.26-.66.85-1.35 1.85-1.35 1.31 0 1.83 1.01 1.83 2.49V19.5h3.36l-.24-6.48Z"
+                />
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+
+            <a href="mailto:adityasingh98767@gmail.com" class="social-chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="2" />
+                <path d="m3 7 9 6 9-6" />
+              </svg>
+              <span>Email</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- 3D Abstract Geometric Avatar (No Photograph) -->
+        <div class="hero-visual">
+          <div class="avatar-stage" id="avatar-stage">
+            <canvas
+              id="three-avatar-canvas"
+              aria-label="Interactive 3D geometric AS avatar"
+            ></canvas>
+            <div class="avatar-fallback" aria-hidden="true">
+              <div class="ring-outer"></div>
+              <div class="ring-inner"></div>
+              <span class="avatar-initials">AS</span>
+            </div>
+            <div class="avatar-hud">
+              <span class="hud-tag">3D CORE // AS-01</span>
+              <span class="hud-hint">Move cursor to interact</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT ME -->
+      <section class="section reveal" id="about">
+        <div class="section-head">
+          <span class="section-kicker">01 // OVERVIEW</span>
+          <h2 class="section-title">About Me</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="glass-card about-card">
+            <div class="about-emblem" aria-hidden="true">
+              <div class="emblem-rings">
+                <span></span>
+                <span></span>
+              </div>
+              <span class="emblem-initials">AS</span>
+            </div>
+
+            <div class="about-text">
+              <p>
+                I am a final-year BCA student with a foundation in C++, Java,
+                and Python. My primary interests are Python programming, data
+                analytics, artificial intelligence, and machine learning.
+              </p>
+              <p>
+                I also have knowledge of Advanced Excel and cybersecurity
+                fundamentals. I enjoy solving problems, learning new
+                technologies, and developing practical software projects.
+              </p>
+            </div>
+          </div>
+
+          <aside class="glass-card profile-card" aria-label="Quick details">
+            <h3>Developer Snapshot</h3>
+            <dl class="snapshot-list">
+              <div>
+                <dt>Name</dt>
+                <dd>Aditya Singh</dd>
+              </div>
+              <div>
+                <dt>Degree</dt>
+                <dd>BCA Final Year (Expected 2027)</dd>
+              </div>
+              <div>
+                <dt>Focus Areas</dt>
+                <dd>Python, AI &amp; ML, Data Analytics, Security</dd>
+              </div>
+              <div>
+                <dt>Location</dt>
+                <dd>Satna, Madhya Pradesh, India</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section class="section reveal" id="skills">
+        <div class="section-head row-between">
+          <div>
+            <span class="section-kicker">02 // TECHNICAL STACK</span>
+            <h2 class="section-title">Skills &amp; Capabilities</h2>
+          </div>
+
+          <div class="skill-filters" role="tablist" aria-label="Filter skills by category">
+            <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button type="button" class="filter-btn" data-filter="programming" role="tab" aria-selected="false">Programming</button>
+            <button type="button" class="filter-btn" data-filter="web" role="tab" aria-selected="false">Web</button>
+            <button type="button" class="filter-btn" data-filter="ai-data" role="tab" aria-selected="false">AI &amp; Data</button>
+            <button type="button" class="filter-btn" data-filter="tools" role="tab" aria-selected="false">Tools</button>
+            <button type="button" class="filter-btn" data-filter="security" role="tab" aria-selected="false">Security</button>
+          </div>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <article class="skill-card tilt-card" data-category="programming" tabindex="0">
+            <div class="skill-top">
+              <span class="skill-cat">Programming</span>
+              <span class="skill-dot"></span>
+            </div>
+            <h3>Python</h3>
+            <p>Core scripting, data structures, dataset processing, and foundational AI &amp; ML workflows.</p>
+          </article>
+
+          <article class="skill-card tilt-card" data-category="programming" tabindex="0">
+            <div class="skill-top">
+              <span class="skill-cat">Programming</span>
+              <span class="skill-dot"></span>
+            </div>
+            <h3>Java</h3>
+            <p>Object-oriented programming principles, problem solving, and structured application logic.</p>
+          </article>
+
+          <article class="skill-card tilt-card" data-category="programming" tabindex="0">
+            <div class="skill-top">
+              <span class="skill-cat">Programming</span>
+              <span class="skill-dot"></span>
+            </div>
+            <h3>C++</h3>
+            <p>Strong foundational programming, algorithmic thinking, and core data structures.</p>
+          </article>
+
+          <article class="skill-card tilt-card" data-category="web" tabindex="0">
+            <div class="skill-top">
+              <span class="skill-cat">Web</span>
+              <span class="skill-dot"></span>
+            </div>
+            <h3>HTML5</h3>
+            <p>Semantic document structure, accessible landmarks, and clean web markup.</p>
+          </article>
+
+          <article class="skill-card tilt-card" data-category="web" tabindex="0">
+            <div class="skill-top">
+              <span class="skill-cat">Web</span>
+              <span class="skill-dot"></span>
+            </div>
+            <h3>CSS3</h3>
+            <p>Modern Grid, Flexbox, 3D transforms, glassmorphism, and custom motion styling.</p>
+          </article>
+
+          <article class="skill-card tilt-card" data-category="web" tabindex="0">
+            <div class="skill-top">
+              <span class="skill-cat">Web</span>
+              <span class="skill-dot"></span>
+            </div>
+            <h3>JavaScript</h3>
+            <p>Interactive DOM logic, event handling, canvas rendering, and dynamic UI workflows.</p>
+          </article>
+
+          <article class="skill-card tilt-card" data-category="web" tabindex="0">
+            <div class="skill-top">
+              <span class="skill-cat">Web</span>
+              <span class="skill-dot"></span>
+            </div>
+            <h3>Responsive Design</h3>
+            <p>Fluid layouts engineered for seamless usability across mobile, tablet, and desktop.</p>
+          </article>
+
+          <article class="skill-card tilt-card" data-category="ai-data" tabindex="0">
+            <div class="skill-top">
+              <span class="skill-cat">AI &amp; Data</span>
+              <span class="skill-dot"></span>
+            </div>
+            <h3>Machine Learning Basics</h3>
+            <p>Exploring core ML concepts, model workflows, and data-driven problem solving.</p>
+          </article>
+
+          <article class="skill-card tilt-card" data-category="ai-data" tabindex="0">
+            <div class="skill-top">
+              <span class="skill-cat">AI &amp; Data</span>
+              <span class="skill-dot"></span>
+            </div>
+            <h3>Data Analytics</h3>
+            <p>Cleaning, structuring, and extracting practical insights from raw datasets.</p>
+          </article>
+
+          <article class="skill-card tilt-card" data-category="ai-data" tabindex="0">
+            <div class="skill-top">
+              <span class="skill-cat">AI &amp; Data</span>
+              <span class="skill-dot"></span>
+            </div>
+            <h3>Advanced Excel</h3>
+            <p>Structured spreadsheets, analytical formulas, and organized tabular reporting.</p>
+          </article>
+
+          <article class="skill-card tilt-card" data-category="tools" tabindex="0">
+            <div class="skill-top">
+              <span class="skill-cat">Tools</span>
+              <span class="skill-dot"></span>
+            </div>
+            <h3>Git</h3>
+            <p>Version tracking, branching workflows, and clean iterative code management.</p>
+          </article>
+
+          <article class="skill-card tilt-card" data-category="tools" tabindex="0">
+            <div class="skill-top">
+              <span class="skill-cat">Tools</span>
+              <span class="skill-dot"></span>
+            </div>
+            <h3>GitHub</h3>
+            <p>Repository hosting, project documentation, and open-source collaboration.</p>
+          </article>
+
+          <article class="skill-card tilt-card" data-category="security" tabindex="0">
+            <div class="skill-top">
+              <span class="skill-cat">Security</span>
+              <span class="skill-dot"></span>
+            </div>
+            <h3>Cybersecurity Fundamentals</h3>
+            <p>Foundational security protocols, threat awareness, and digital safety practices.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section class="section reveal" id="projects">
+        <div class="section-head">
+          <span class="section-kicker">03 // SELECTED WORK</span>
+          <h2 class="section-title">Featured Projects</h2>
+        </div>
+
+        <div class="projects-grid">
+          <article
+            class="project-card-3d tilt-card"
+            data-project="python-data"
+            tabindex="0"
+            role="button"
+            aria-label="Open details for Core Python and Data Processing Model"
+          >
+            <div class="card-3d-inner">
+              <div class="project-visual">
+                <div class="geo-orb" aria-hidden="true">
+                  <span class="orb-ring"></span>
+                  <span class="orb-core"></span>
+                </div>
+                <span class="project-index">01</span>
+              </div>
+
+              <div class="project-body">
+                <span class="project-type">Python &amp; Data Structures</span>
+                <h3>Core Python &amp; Data Processing Model</h3>
+                <p>
+                  Dataset processing and analysis using Python and basic data
+                  structures for structured, reliable data handling.
+                </p>
+                <ul class="tech-tags">
+                  <li>Python</li>
+                  <li>Data Structures</li>
+                  <li>Data Analytics</li>
+                </ul>
+              </div>
+
+              <div class="project-footer">
+                <span class="card-action">Inspect Architecture &rarr;</span>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="project-card-3d tilt-card"
+            data-project="web-basics"
+            tabindex="0"
+            role="button"
+            aria-label="Open details for Web Development Basics"
+          >
+            <div class="card-3d-inner">
+              <div class="project-visual">
+                <div class="geo-orb" aria-hidden="true">
+                  <span class="orb-ring"></span>
+                  <span class="orb-core"></span>
+                </div>
+                <span class="project-index">02</span>
+              </div>
+
+              <div class="project-body">
+                <span class="project-type">Frontend Engineering</span>
+                <h3>Web Development Basics</h3>
+                <p>
+                  Responsive interfaces built using HTML5 and CSS3 with clean
+                  layout structure across screen sizes.
+                </p>
+                <ul class="tech-tags">
+                  <li>HTML5</li>
+                  <li>CSS3</li>
+                  <li>Responsive Design</li>
+                </ul>
+              </div>
+
+              <div class="project-footer">
+                <span class="card-action">Inspect Architecture &rarr;</span>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="project-card-3d tilt-card"
+            data-project="ai-ml"
+            tabindex="0"
+            role="button"
+            aria-label="Open details for AI and Machine Learning Exploration"
+          >
+            <div class="card-3d-inner">
+              <div class="project-visual">
+                <div class="geo-orb" aria-hidden="true">
+                  <span class="orb-ring"></span>
+                  <span class="orb-core"></span>
+                </div>
+                <span class="project-index">03</span>
+              </div>
+
+              <div class="project-body">
+                <span class="project-type">AI &amp; ML Workflows</span>
+                <h3>AI &amp; Machine Learning Exploration</h3>
+                <p>
+                  Learning machine learning concepts and building practical
+                  Python-driven data analysis workflows.
+                </p>
+                <ul class="tech-tags">
+                  <li>Machine Learning</li>
+                  <li>Python</li>
+                  <li>Workflows</li>
+                </ul>
+              </div>
+
+              <div class="project-footer">
+                <span class="card-action">Inspect Architecture &rarr;</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- EXPERIENCE & ACHIEVEMENTS + EDUCATION -->
+      <section class="section split-grid reveal" id="experience">
+        <div>
+          <div class="section-head">
+            <span class="section-kicker">04 // JOURNEY</span>
+            <h2 class="section-title">Experience &amp; Achievements</h2>
+          </div>
+
+          <div class="timeline">
+            <article class="glass-card timeline-card">
+              <div class="timeline-meta">
+                <span class="tag-pill">Lead Developer / Creator</span>
+              </div>
+              <h3>AI &amp; Python Projects</h3>
+              <p>
+                Designing and building practical software, Python data
+                processing scripts, and foundational AI &amp; ML exploration
+                workflows.
+              </p>
+            </article>
+
+            <article class="glass-card timeline-card">
+              <div class="timeline-meta">
+                <span class="tag-pill">Participant &bull; The Drop Organization</span>
+              </div>
+              <h3>Cybersecurity Seminar</h3>
+              <p>
+                Learned foundational security protocols, threat awareness, and
+                digital safety basics.
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <div id="education">
+          <div class="section-head">
+            <span class="section-kicker">05 // ACADEMICS</span>
+            <h2 class="section-title">Education</h2>
+          </div>
+
+          <div class="timeline">
+            <article class="glass-card timeline-card">
+              <div class="timeline-meta">
+                <span class="tag-pill">Expected 2027</span>
+              </div>
+              <h3>BCA Final Year</h3>
+              <p>Shri Ramakrishna Group of Institutions</p>
+            </article>
+
+            <article class="glass-card timeline-card">
+              <div class="timeline-meta">
+                <span class="tag-pill">CBSE</span>
+              </div>
+              <h3>Class 12 CBSE</h3>
+              <p>Priyamvada Birla Senior Secondary School</p>
+            </article>
+
+            <article class="glass-card timeline-card">
+              <div class="timeline-meta">
+                <span class="tag-pill">CBSE</span>
+              </div>
+              <h3>Class 10 CBSE</h3>
+              <p>Priyamvada Birla Senior Secondary School</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT & FOOTER -->
+      <footer class="section footer-section reveal" id="contact">
+        <div class="glass-card contact-hub">
+          <div class="contact-intro">
+            <span class="section-kicker">06 // CONNECT</span>
+            <h2 class="section-title">Let's Build Together</h2>
+            <p>
+              Open to software engineering opportunities, Python &amp; AI/ML
+              collaborations, and practical development projects.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <a href="mailto:adityasingh98767@gmail.com" class="contact-tile">
+              <span class="contact-label">Email</span>
+              <strong>adityasingh98767@gmail.com</strong>
+            </a>
+
+            <a href="tel:+917828139753" class="contact-tile">
+              <span class="contact-label">Phone</span>
+              <strong>+91 7828139753</strong>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/aditya-singh-16923a401"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-tile"
+            >
+              <span class="contact-label">LinkedIn</span>
+              <strong>aditya-singh-16923a401 &nearr;</strong>
+            </a>
+
+            <a
+              href="https://github.com/adityasinghchandelbuilds"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-tile"
+            >
+              <span class="contact-label">GitHub</span>
+              <strong>adityasinghchandelbuilds &nearr;</strong>
+            </a>
+          </div>
+
+          <div class="contact-bottom">
+            <span class="location-line">
+              Based in Satna, Madhya Pradesh, India
+            </span>
+            <button
+              type="button"
+              class="btn btn-glass btn-sm"
+              id="copy-email-btn"
+            >
+              Copy Email Address
+            </button>
+          </div>
+        </div>
+
+        <div class="footer-bar">
+          <span>&copy; 2026 Aditya Singh. All rights reserved.</span>
+          <a href="#hero" class="back-to-top">Back to top &uarr;</a>
+        </div>
+      </footer>
+    </main>
+
+    <!-- Project Details Modal -->
+    <div
+      class="project-modal"
+      id="project-modal"
+      hidden
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+    >
+      <div class="modal-backdrop" id="modal-backdrop"></div>
+      <div class="modal-panel">
+        <button
+          type="button"
+          class="modal-close"
+          id="modal-close"
+          aria-label="Close project details"
+        >
+          &times;
+        </button>
+        <span class="modal-tag" id="modal-category"></span>
+        <h3 class="modal-title" id="modal-title"></h3>
+        <p class="modal-desc" id="modal-desc"></p>
+        <ul class="modal-highlights" id="modal-highlights"></ul>
+        <div class="modal-actions">
+          <a
+            href="https://github.com/adityasinghchandelbuilds"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary btn-sm"
+          >
+            View GitHub Profile &nearr;
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <script src="app.js?v=5" defer></script>
+    <script type="module" src="three-scene.js?v=5"></script>
+  </body>
+</html>
